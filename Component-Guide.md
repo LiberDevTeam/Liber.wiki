@@ -2,6 +2,8 @@
 
 ## Atomic Design
 
+
+
 ### atoms
 - only use props
 - どのコンポーネントにも依存しません
@@ -12,7 +14,7 @@
 
 ### organisms
 - dependency Injection component
-- only use children(だがここが守れない気がするのでここの規約は要検討)
+- only use props
 - atoms, moleculesにのみ依存します
 - 汎用性を考慮すべきです
 - molecules, atomsでのみ使用するAPI等からの外部依存データはここで取得します
