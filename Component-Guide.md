@@ -12,7 +12,7 @@
 
 ### organisms
 - dependency Injection component
-- only use props
+- only use children(だがここが守れない気がするのでここの規約は要検討)
 - atoms, moleculesにのみ依存します
 - 汎用性を考慮すべきです
 - molecules, atomsでのみ使用するAPI等からの外部依存データはここで取得します
