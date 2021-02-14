@@ -23,12 +23,14 @@
 - styling component
 - only use children, no use props
 - 原則として、どのコンポーネントにも依存しません。ヘッダーやフッターなど各ページ共通するコンポーネントに限り、依存を許可します。
+  - ex) place単品取得、ユーザープロフィール取得
 
 ### pages
 - dependency Injection component
 - unique component. Don't consider generality.
 - どのコンポーネントに依存しても構いません
 -  pages傘下の複数のコンポーネントで使用するAPI等からの外部依存データはここで取得します
+  - ex) place一覧、ユーザー一覧
 
 ## 参考
 
