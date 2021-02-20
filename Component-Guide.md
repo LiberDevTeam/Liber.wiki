@@ -4,12 +4,13 @@
 
 Atomic Designを踏襲しますが、だいたいそのまま使うと破綻することが多いので規約化します
 
-| 項目      |  Pages  |  Templates  | Organisms | Molecules | Atoms |
-| -------- | ---- |||||
-| Storybook |  No |||||
-| 汎用性    |  Templates, Organisms  |||||
-| 依存      | ||||
-
+| 項目      | Storybook | 汎用性 | 依存コンポーネント   | 
+| --------- | --------- | ------ | -------------------- | 
+| Pages     | false     | false  | Templates, Organisms | 
+| Templates | false     | false  | Organisms            | 
+| Organisms | true      | false  | Molecules            | 
+| Molecules | true      | true   | Atoms                | 
+| Atoms     | true      | true   | ×                    | 
 ### atoms
 - only use props
 - どのコンポーネントにも依存しません
