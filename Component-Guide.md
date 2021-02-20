@@ -4,6 +4,12 @@
 
 Atomic Designを踏襲しますが、だいたいそのまま使うと破綻することが多いので規約化します
 
+| 項目      |  Pages  |  Templates  | Organisms | Molecules | Atoms |
+| -------- | ---- |||||
+| Storybook |  No |||||
+| 汎用性    |  Templates, Organisms  |||||
+| 依存      | ||||
+
 ### atoms
 - only use props
 - どのコンポーネントにも依存しません
@@ -37,6 +43,11 @@ Atomic Designを踏襲しますが、だいたいそのまま使うと破綻す�
   - ex) place一覧、ユーザー一覧
 
 ## ディレクトリ構成
+
+storybook管理化 → `components`
+storybookでは管理しない → src直下
+
+みたいな
 
 * src
   * components
