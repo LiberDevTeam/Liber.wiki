@@ -2,22 +2,26 @@
 
 ## Atomic Design
 
-
+Atomic Designを踏襲しますが、だいたいそのまま使うと破綻することが多いので規約化します
 
 ### atoms
 - only use props
 - どのコンポーネントにも依存しません
+- Storybookで管理します
+- 汎用性を考慮すべきです
 
 ### molecules
 - only use props
 - atomsの集合体であり、atomsにのみ依存します
+- Storybookで管理します
+- 汎用性を考慮すべきです
 
 ### organisms
 - dependency Injection component
 - only use props
 - atoms, moleculesにのみ依存します
-- 汎用性を考慮すべきです
 - molecules, atomsでのみ使用するAPI等からの外部依存データはここで取得します
+- Storybookで管理します
 
 ### templates
 - styling component
@@ -31,6 +35,16 @@
 - どのコンポーネントに依存しても構いません
 -  pages傘下の複数のコンポーネントで使用するAPI等からの外部依存データはここで取得します
   - ex) place一覧、ユーザー一覧
+
+## ディレクトリ構成
+
+* src
+  * components
+    * atoms
+    * molecules
+    * organisms
+  * templates
+  * pages
 
 ## 参考
 
