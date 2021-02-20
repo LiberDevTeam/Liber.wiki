@@ -8,7 +8,8 @@ Atomic Designを踏襲しますが、だいたいそのまま使うと破綻す�
 | --------- | --------- | ------ | ------------------------------ | --------------- | -------------------- | --- | 
 | Pages     | false     | false  | true                           | ×               | Templates, Organisms |     | 
 | Templates | false     | false  | false                          | Children        | Organisms            |     | 
-| Organisms | true      | false  | true                           | Children, Props | Molecules            |     | 
+| Something?| true      | false  | true                           | Props           | Templates, Organisms |     | 
+| Organisms | true      | true   | false                          | Children        | Molecules            |     | 
 | Molecules | true      | true   | false                          | Props           | Atoms                |     | 
 | Atoms     | true      | true   | false                          | Props           | ×                    |     | 
 
@@ -25,10 +26,19 @@ Atomic Designを踏襲しますが、だいたいそのまま使うと破綻す�
 - 汎用性を考慮すべきです
 
 ### organisms
+- component template
+- only use children, no use props
+- どのコンポーネントにも依存しません。ヘッダーやフッターなど各ページ共通するコンポーネントに限り、依存を許可します。
+- Storybookで管理します
+- 汎用性を考慮すべきです
+
+## †なにか†
+
+- Units?Flocks?Organismsの塊、提唱されてるAtomic Designにはない概念(たぶんこれないと色々厳しそう)
 - dependency Injection component
-- only use props
-- atoms, moleculesにのみ依存します
+- Pagesコンポーネントの一部を構成
 - molecules, atomsでのみ使用するAPI等からの外部依存データはここで取得します
+- Pages以外のどのコンポーネントに依存しても構いません
 - Storybookで管理します
 
 ### templates
